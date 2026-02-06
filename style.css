@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Roboto";
+    background-color: #f4f6f5;
+    background-image: linear-gradient(rgba(0, 0, 0 ,0.5), rgba(0, 0, 0 ,0.3)), url(aaa.jpeg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+
+header{
+    /* background-color: #1e7f4f;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0b4d2c;
+    padding: 10px 40px;
+    color: white;
+}
+
+.logo span{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 3px 4px;
+}
+.logo span{
+    color: #ffd700;
+}
+
+nav a{
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover{
+    color: #00ff88;
+}
+
+.icons{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+nav .active{
+    background-color: #ffd700;
+    padding: 3px 4px;
+}
+nav .active:hover{
+    color: #ffffff;
+    background: black;
+   border: none;
+}
+
+nav a:hover{
+    color: #ffd700;
+    border-bottom: 1px solid yellow;
+
+}
+
+.section_ecrit h2{
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    letter-spacing: 1px;
+    font-size: 30px;
+}
+.hero_{
+    justify-content: center;
+    margin-top: 10rem;
+    margin-left: 12rem;
+    color: #ffffff;
+    font-size: 30px;
+    background: rgba(247, 243, 243, 0.13);
+    margin-right: 6rem;
+    
+}
+
+.hero_ p:first-child{
+    text-align: center;
+    margin-right: 7rem;
+}
+
+.hero_ p:last-child{
+    margin-right: 7rem;
+}
+.hero-content{
+    position: relative;
+    color: white;
+    margin-left: 60px;
+    max-width: 500px;
+}
+
+.hero-content h1{
+    font-size: 40px;
+    margin: 10px 0;
+   
+}
+.desc{
+    font-size: 30px;
+    text-align: center;
+
+}
+.btn{
+    width: 200px;
+    height: 40px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    position: absolute;
+    left: 43%;
+    top: 80%;
+    font-weight: 400;
+    transition: 0.5s ease-in-out;
+    cursor: pointer;
+}
+.btn a{
+    text-decoration: none;
+    color: green;
+    font-size: 20px;
+    font-weight: 600;
+}
+.btn:hover{
+    box-shadow: 0 0 29px #ffffff, 0 0 29px #ffffff;
+}
+footer{
+    background-color: #1e7f4f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    font-size: 20px;
+    letter-spacing: 1px;
+    display: flex;
+    margin-top: 50px;
+}
+ .fa-faceboock{
+    background-color: #ffffff;
+    border-radius: 50%;
+    border: none;
+ }
+
+footer p strong .span1::after{
+    content: "Chez AgroMarket, nous sélectionnons uniquement des produits agricoles de haute qualité pour garantir le meilleur goût, la valeur nutritionnelle et la satisfaction de nos clients.";
+    display: block;
+    font-size: 10px;
+    margin-top: 5px;
+    letter-spacing: normal;
+    font-weight: normal;
+}
+footer p .span2::after{
+    content: "Nos produits proviennent directement du champ, pour vous offrir une fraîcheur naturelle, authentique et savoureuse, chaque jour.";
+    display: block;
+    font-size: 10px;
+    margin-top: 5px;
+    letter-spacing: normal;
+    font-weight: normal;
+}
+footer p .span3::after{
+    content: "AgroMarket vous garantit un service fiable, des produits authentiques et des prix transparents, pour une expérience d’achat en toute confiance.";
+    display: block;
+    font-size: 10px;
+    margin-top: 5px;
+    letter-spacing: normal;
+    font-weight: normal;
+}

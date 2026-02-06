@@ -1,0 +1,243 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Roboto";
+    background: rgb(0, 0, 0, 0.7);
+    height: 150vh;
+    background-image: linear-gradient(rgba(0, 0, 0 ,0.2), rgba(0, 0, 0 ,0.4)),url(poivron.jpg);
+}
+
+header{
+    background-color: #1e7f4f;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 3px 4px;
+}
+.logo span{
+    color: #ffd700;
+}
+nav a{
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav .active{
+    background-color: #ffd700;
+    padding: 3px 5px;
+}
+nav .active:hover{
+    color: #ffffff;
+    border: none;
+    background: black;
+}
+
+nav a:hover{
+    color: #ffd700;
+    border-bottom: 1px solid yellow;
+}
+
+.produit{
+    width: 90%;
+    margin: 50px auto;
+    text-align: center;
+}
+img{
+    width: 800px;
+    height: 400px;
+    margin-right: 10rem;
+    margin-top: -3rem;
+    float: left;
+    margin-left: -5rem;
+}
+img:hover{
+    transform: translateY(-10px);
+}
+.produit h2{
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.produit p{
+    font-size: 19px;
+    margin-bottom: 40px;
+    color: white;
+    margin-top: 1rem;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    justify-content: center;
+    font-weight: normal;
+
+}
+.produit .bt{
+    width: 100px;
+    height: 30px;
+    background: #ffd700;
+    color: #ffffff;
+    margin-left: 55rem;
+    margin-top: -1rem;
+}
+.produit .bt:hover{
+    background: beige;
+    color: #141414;
+}
+.cartes{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+.carts_produits{
+    background: #33333394;
+    margin-bottom: 4rem;
+    padding-top: 3rem;
+    padding-bottom: 1rem;
+
+}
+.carts_produits .carte::after{
+    content: "";
+}
+.carts_produits .section-title{
+     position: absolute;
+    top: 17rem;
+    color: #ffffff;
+    margin-left: 8rem;
+    font-size: 30px;
+    margin-top: 14rem;
+}
+.carte{
+    background: #1e7f4f;
+    width: 320px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgb(0, 0, 0, 0.4), 0 10px 28px rgb(0, 0, 0, 0.4);
+    transition: 0.3;
+    
+}
+
+
+.carte:hover{
+    transform: translateY(-10px);
+}
+
+.carte img{
+    width: 195%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.carte-content{
+    padding: 15px;
+    text-align: left;
+}
+
+.carte-content h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-family: "roboto";
+}
+
+.carte-content p{
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: white;
+    font-family: "roboto";
+    margin-top: 2rem;
+}
+
+.prix{
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.btn{
+    background: #f3f7f5;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #141414;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-top: 1rem;
+}
+button{
+    background: #f3f7f5;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #141414;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+
+button:hover{
+    background: rgb(32, 31, 31);
+    color: #e9f0ec;
+}
+
+footer{
+    background-color: #1e7f4f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: inherit;
+    bottom: 0;
+    width: 100%;
+    font-size: 20px;
+    letter-spacing: 5px;
+    display: flex;
+    justify-content: center;
+    gap: 15rem;
+
+}
+footer p strong .span1::after{
+    content: "Chez AgroMarket, nous sélectionnons uniquement des produits agricoles de haute qualité pour garantir le meilleur goût, la valeur nutritionnelle et la satisfaction de nos clients.";
+    display: block;
+    font-size: 10px;
+    margin-top: 5px;
+    letter-spacing: normal;
+    font-weight: normal;
+}
+footer p .span2::after{
+    content: "Nos produits proviennent directement du champ, pour vous offrir une fraîcheur naturelle, authentique et savoureuse, chaque jour.";
+    display: block;
+    font-size: 10px;
+    margin-top: 5px;
+    letter-spacing: normal;
+    font-weight: normal;
+}
+footer p .span3::after{
+    content: "AgroMarket vous garantit un service fiable, des produits authentiques et des prix transparents, pour une expérience d’achat en toute confiance.";
+    display: block;
+    font-size: 10px;
+    margin-top: 5px;
+    letter-spacing: normal;
+    font-weight: normal;
+}
+
+section p .span0{
+    font-size: 18px;
+    text-align: center;
+    gap: 10px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
